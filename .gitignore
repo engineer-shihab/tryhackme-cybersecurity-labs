@@ -1,0 +1,30 @@
+# --- Never commit unredacted sources or private material ---
+/originals/
+/raw/
+/private/
+/unredacted/
+*_original.*
+*CybersecurityLabs-7.pdf
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Temporary / backup files ---
+*.tmp
+*.bak
+*.log
+
+# --- Python (if helper scripts are added later) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
